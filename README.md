@@ -11,6 +11,10 @@ a **breadboard picture** you can follow while building.
 
 Built at the Imperial AI Society hackathon (Autonomous Agents track).
 
+**Team:** Eric Zhu & Joyce Shen
+
+**Demo video:** [media/demo_video.mp4](media/demo_video.mp4)
+
 ```
 "an ESP32 that waters my plant when the soil is dry"
         │
@@ -404,3 +408,7 @@ tests/test_core_run.py
   firmware decision's confidence is lowered.
 * Generated wiring is for low-voltage hobby circuits; check current draw and power supply before connecting
   motors or pumps.
+
+## Team
+
+Built by **Eric Zhu** and **Joyce Shen** at the Imperial College AI Society hackathon, November 2026.
