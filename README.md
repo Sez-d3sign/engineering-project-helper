@@ -31,7 +31,7 @@ Built at the Imperial AI Society hackathon (Autonomous Agents track).
                     └──── partial rebuild of the affected stages ◄────────┘
 ```
 
-## Merged workflow (Eric + Joyce)
+## Merged workflow (Sihan + Joyce)
 
 The pipeline below is wrapped in the agreed product flow:
 
